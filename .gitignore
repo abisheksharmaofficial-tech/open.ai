@@ -1,0 +1,9 @@
+﻿node_modules
+dist
+dist-ssr
+.env
+.env.*
+!.env.example
+.trick-a4if-master-profile
+*.local
+.DS_Store
